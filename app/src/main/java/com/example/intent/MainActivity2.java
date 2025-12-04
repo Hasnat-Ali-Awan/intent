@@ -37,7 +37,7 @@ public class MainActivity2 extends AppCompatActivity {
         String email = intent.getStringExtra("email");
 
         // 4. Set the text
-        textView.setText(username);
-        textView2.setText(email);
+        textView.setText(String.format("Name : %s", username));
+        textView2.setText(String.format("Email : %s", email));
     }
 }
